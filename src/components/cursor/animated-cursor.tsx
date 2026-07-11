@@ -114,7 +114,7 @@ export const FollowPointer = ({ x, y, name, style, ...props }: { x: any; y: any;
           </g>
 
         </svg>
-        <div className="w-fit rounded-full bg-sky-500 px-2 py-1 text-white">{name || 'Andre'}</div>
+        <div className="w-fit rounded-full bg-sky-500 px-2 py-1 text-white">{name || 'Nabil'}</div>
       </motion.div>
     </>
   )

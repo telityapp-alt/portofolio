@@ -19,25 +19,19 @@ export default function About() {
       <section className="flex flex-col gap-4 w-full" style={{ "--stagger": 1 } as React.CSSProperties}>
         <Avatar className="w-20 h-20">
           <AvatarImage src="/profilePicture.png" alt="Profile Picture" />
-          <AvatarFallback>AS</AvatarFallback>
+          <AvatarFallback>NA</AvatarFallback>
         </Avatar>
-        <h1> Hey I'm Andre! </h1>
+        <h1> Hey I'm Nabil! </h1>
         <div className="flex flex-col gap-6">
           <span className="text-base leading-relaxed">
-            Welcome to <em>my space on the internet.</em> I'm a design engineer who codes and crafts product strategies. Currently working at Praia Healthcare.
+            Welcome to <em>my space on the internet.</em> I'm an ERP Consultant and Apps Developer based in Banda Aceh, Indonesia. Currently co-founding Vable AI and Aire.
           </span>
           <div className="flex flex-row gap-4">
             <Button asChild variant="secondary" size="sm" className="gap-2">
-              <Link to="https://x.com/andregsweb" target="_blank" rel="noopener noreferrer"><Twitter className="w-5 h-5" />Twitter</Link>
+              <Link to="https://www.linkedin.com/in/m-nabil-azra-b1564a1b9/" target="_blank" rel="noopener noreferrer"><Linkedin className="w-5 h-5" />LinkedIn</Link>
             </Button>
             <Button asChild variant="secondary" size="sm" className="gap-2">
-              <Link to="https://www.linkedin.com/in/andregsweb/" target="_blank" rel="noopener noreferrer"><Linkedin className="w-5 h-5" />Linkedin</Link>
-            </Button>
-            <Button asChild variant="secondary" size="sm" className="gap-2">
-              <Link to="https://github.com/andregsweb" target="_blank" rel="noopener noreferrer"><Github className="w-5 h-5" />GitHub</Link>
-            </Button>
-            <Button asChild variant="secondary" size="sm" className="gap-2">
-              <Link to="mailto:hi@andregs.com" target="_blank" rel="noopener noreferrer"><Mail className="w-5 h-5" />Mail</Link>
+              <Link to="mailto:nabilazra1234@gmail.com" target="_blank" rel="noopener noreferrer"><Mail className="w-5 h-5" />Mail</Link>
             </Button>
           </div>
         </div>

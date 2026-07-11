@@ -108,7 +108,7 @@ export default function Home() {
 
             </div>
 
-            <FollowPointer style={{ "--stagger": 14 } as React.CSSProperties} x={1800} y={1000} name="Andre"></FollowPointer>
+            <FollowPointer style={{ "--stagger": 14 } as React.CSSProperties} x={1800} y={1000} name="Nabil"></FollowPointer>
 
             <img draggable="false" loading="lazy" style={{ "--stagger": 10 } as React.CSSProperties} className="select-none relative w-40 col-start-6 row-start-4 right-[60px] rotate-[-18deg] right-[230px] bottom-[80px] " width={600} height={600} src="/about-me/stickers/Ken.png" alt="Profile example" />
 
@@ -119,12 +119,12 @@ export default function Home() {
                 <div className="flex gap-3 items-center ">
                   <Avatar className="size-12 sm:size-14">
                     <AvatarImage src="/profilePicture.png" alt="Profile Picture" />
-                    <AvatarFallback>AS</AvatarFallback>
+                    <AvatarFallback>NA</AvatarFallback>
                   </Avatar>
                   <div className="flex flex-1 justify-between items-center">
                     <div className="flex flex-col">
-                      <p className="text-base sm:text-xl font-medium"> Andre Souza </p>
-                      <p className="text-base font-medium text-muted-foreground"> Design Engineer </p>
+                      <p className="text-base sm:text-xl font-medium"> M Nabil Azra </p>
+                      <p className="text-base font-medium text-muted-foreground"> ERP Consultant & Apps Devs </p>
                     </div>
                     <div className="sm:size-10 size-8">
                       <svg width="100%" height="100%" viewBox="0 0 170 170" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -137,41 +137,24 @@ export default function Home() {
 
                 <div className="flex flex-col gap-4">
                   <span className="text-sm sm:text-base leading-relaxed">
-                    Welcome to <em>my space on the internet.</em> I'm a design engineer who crafts interactions that spark joy, delight, and a sense of magic in users.
+                    Welcome to <em>my space on the internet.</em> I'm an ERP Consultant (Odoo, ERPNext) who builds on SaaS what others think needs on-premise.
                   </span>
 
-                  <p className="hidden sm:inline text-sm sm:text-base">Growing up, I spent hours playing Street Fighter, Donkey Kong, and Super Mario in a Super Nintendo with my dad, and somewhere between levels, I developed high expectations for how interactions should feel. </p>
+                  <p className="hidden sm:inline text-sm sm:text-base">Currently co-founding Vable AI (voice-native ERP) and Aire (AI hiring). Based in Banda Aceh, Indonesia.</p>
 
-                  <p className="text-sm sm:text-base leading-relaxed">Have fun exploring my portfolio, and feel free to connect below.</p>
+                  <p className="text-sm sm:text-base leading-relaxed">Feel free to explore and connect below.</p>
 
                   <div className="flex flex-row gap-4">
                     <Button asChild variant="secondary" size="sm" className="gap-2">
-                      <Link to="https://x.com/andregsweb" target="_blank" rel="noopener noreferrer">
-
-                        <Twitter className="w-5 h-5" />
-                        <span className="hidden sm:inline">Twitter </span>
-
-                      </Link>
-                    </Button>
-                    <Button asChild variant="secondary" size="sm" className="gap-2">
-                      <Link to="https://www.linkedin.com/in/andregsweb/" target="_blank" rel="noopener noreferrer">
+                      <Link to="https://www.linkedin.com/in/m-nabil-azra-b1564a1b9/" target="_blank" rel="noopener noreferrer">
                         <Linkedin className="w-5 h-5" />
-                        <span className="hidden sm:inline">Linkedin  </span>
-
+                        <span className="hidden sm:inline">LinkedIn</span>
                       </Link>
                     </Button>
                     <Button asChild variant="secondary" size="sm" className="gap-2">
-                      <Link to="https://github.com/andregsweb" target="_blank" rel="noopener noreferrer">
-                        <Github className="w-5 h-5" />
-                        <span className="hidden sm:inline"> GitHub  </span>
-
-                      </Link>
-                    </Button>
-                    <Button asChild variant="secondary" size="sm" className="gap-2">
-                      <Link to="mailto:hi@andregs.com" target="_blank" rel="noopener noreferrer">
+                      <Link to="mailto:nabilazra1234@gmail.com" target="_blank" rel="noopener noreferrer">
                         <Mail className="w-5 h-5" />
-                        <span className="hidden sm:inline"> Mail  </span>
-
+                        <span className="hidden sm:inline">Mail</span>
                       </Link>
                     </Button>
                   </div>
@@ -182,59 +165,38 @@ export default function Home() {
                 <ul className="flex flex-col gap-4">
 
                   <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#1798D5] flex-none"></div>
+                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#6C47FF] flex-none"></div>
                     <div className="flex flex-row w-full justify-between sm:items-center gap-4">
                       <div className="flex flex-col">
-                        <span className="text-sm sm:text-base font-medium"> Praia Health </span>
-                        <span className="text-sm text-muted-foreground"> Staff Product Designer </span>
+                        <span className="text-sm sm:text-base font-medium"> Vable AI </span>
+                        <span className="text-sm text-muted-foreground"> Co-Founder </span>
                       </div>
                       <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2024 – Present</Badge>
                     </div>
                   </li>
 
                   <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block size-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#00A868] flex-none"></div>
+                    <div className="hidden sm:block size-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#0EA5E9] flex-none"></div>
                     <div className="flex flex-row w-full justify-between sm:items-center gap-4">
                       <div className="flex flex-col">
-                        <span className="text-sm sm:text-base font-medium"> Stone </span>
-                        <span className="text-sm text-muted-foreground"> Specialist Product Designer </span>
+                        <span className="text-sm sm:text-base font-medium"> Aire (AI Hiring) </span>
+                        <span className="text-sm text-muted-foreground"> Co-Founder </span>
                       </div>
-                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2022 – 2024</Badge>
+                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2024 – Present</Badge>
                     </div>
                   </li>
 
                   <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#65A300] flex-none"></div>
+                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#714B67] flex-none"></div>
                     <div className="flex flex-row w-full justify-between sm:items-center gap-4">
                       <div className="flex flex-col">
-                        <span className="text-sm sm:text-base font-medium"> Pagar.me </span>
-                        <span className="text-sm text-muted-foreground"> Senior Product Designer </span>
+                        <span className="text-sm sm:text-base font-medium"> ERP Consultant </span>
+                        <span className="text-sm text-muted-foreground"> Odoo & ERPNext · Freelance </span>
                       </div>
-                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2019 – 2022</Badge>
+                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2022 – Present</Badge>
                     </div>
                   </li>
 
-                  <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#FF530A] flex-none"></div>
-                    <div className="flex flex-row w-full justify-between sm:items-center gap-4">
-                      <div className="flex flex-col">
-                        <span className="text-sm sm:text-base font-medium"> Try </span>
-                        <span className="text-sm text-muted-foreground"> UX Designer & Researcher </span>
-                      </div>
-                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2018 – 2019</Badge>
-                    </div>
-                  </li>
-
-                  <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#2E5BAA] flex-none"></div>
-                    <div className="flex flex-row w-full justify-between sm:items-center gap-4">
-                      <div className="flex flex-col ">
-                        <span className="text-sm sm:text-base font-medium"> National Council of Science </span>
-                        <span className="text-sm text-muted-foreground"> UX Designer  </span>
-                      </div>
-                      <Badge variant="secondary" className="tabular text-xs font-normal text-muted-foreground w-fit">2018</Badge>
-                    </div>
-                  </li>
                 </ul>
               </div>
             </div>
@@ -246,54 +208,41 @@ export default function Home() {
 
                 <ul className="flex flex-col gap-4">
                   <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#1474FF] flex-none"></div>
-                    <div className="w-full flex flex-col gap-4">
-                      <div className="flex flex-row w-full justify-between gap-8 items-center justify-center">
-                        <div className="flex flex-col ">
-                          <span className="font-medium"> Meiuca </span>
-                          <span className="text-sm text-muted-foreground"> Design System & Ops</span>
-                        </div>
-                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground ">2021</Badge>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#404040] flex-none"></div>
-                    <div className="w-full flex flex-col gap-4">
-                      <div className="flex flex-row w-full justify-between gap-4 items-center justify-center">
-                        <div className="flex flex-col ">
-                          <span className="font-medium"> Interaction Design Foundation </span>
-                          <span className="text-sm text-muted-foreground"> Psychology of Interaction </span>
-                        </div>
-                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground ">2019</Badge>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#F78B1F] flex-none"></div>
+                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#005A8E] flex-none"></div>
                     <div className="w-full flex flex-col gap-4">
                       <div className="flex flex-row w-full justify-between gap-8 items-center justify-center">
                         <div className="flex flex-col">
-                          <div className="flex flex-col ">
-                            <span className="font-medium"> SENAC - BA </span>
-                            <span className="text-sm text-muted-foreground"> Interaction Design </span>
-                          </div>
+                          <span className="font-medium"> Universitas Syiah Kuala </span>
+                          <span className="text-sm text-muted-foreground"> Banda Aceh, Indonesia</span>
                         </div>
-                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground ">2016 - 2019</Badge>
+                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground ">2020 – Present</Badge>
                       </div>
                     </div>
                   </li>
 
                   <li className="flex flex-row gap-4 inline-flex items-center justify-center">
-                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#F15A24] flex-none"></div>
-                    <div className="flex flex-row w-full justify-between gap-8 items-center justify-center">
-                      <div className="flex flex-col ">
-                        <span className="font-medium"> Adobe School of Arts  </span>
-                        <span className="text-sm text-muted-foreground"> 3D & Motion Graphics </span>
+                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#005A8E] flex-none"></div>
+                    <div className="w-full flex flex-col gap-4">
+                      <div className="flex flex-row w-full justify-between gap-4 items-center justify-center">
+                        <div className="flex flex-col">
+                          <span className="font-medium"> Universitas Syiah Kuala </span>
+                          <span className="text-sm text-muted-foreground"> Banda Aceh, Indonesia </span>
+                        </div>
+                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground">2020 – Present</Badge>
                       </div>
-                      <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground ">2014 - 2016</Badge>
+                    </div>
+                  </li>
+
+                  <li className="flex flex-row gap-4 inline-flex items-center justify-center">
+                    <div className="hidden sm:block h-10 w-10 flex-none inline-flex items-center justify-center rounded-sm bg-[#714B67] flex-none"></div>
+                    <div className="w-full flex flex-col gap-4">
+                      <div className="flex flex-row w-full justify-between gap-4 items-center justify-center">
+                        <div className="flex flex-col">
+                          <span className="font-medium"> Odoo Functional </span>
+                          <span className="text-sm text-muted-foreground"> ERP Configuration & Implementation </span>
+                        </div>
+                        <Badge variant="secondary" className="shrink-0 tabular text-xs font-normal text-muted-foreground">2022</Badge>
+                      </div>
                     </div>
                   </li>
                 </ul>

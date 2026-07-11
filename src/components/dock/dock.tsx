@@ -307,7 +307,7 @@ export default function Dock() {
         />
         <AppIcon
           href="/photos"
-          ariaLabel="Photos"
+          ariaLabel="UI"
           isActive={pathname.startsWith("/photos")}
           FilledIcon={CameraFilled}
           OutlinedIcon={CameraOutlined}

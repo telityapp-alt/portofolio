@@ -280,9 +280,9 @@ export default function Dock() {
           onClick={handleClick}
         />
         <AppIcon
-          href="/craft"
-          ariaLabel="Craft"
-          isActive={pathname.startsWith("/craft")}
+          href="/research"
+          ariaLabel="Research"
+          isActive={pathname.startsWith("/research")}
           FilledIcon={CraftFilled}
           OutlinedIcon={CraftOutlined}
           onClick={handleClick}

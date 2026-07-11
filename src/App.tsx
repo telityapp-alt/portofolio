@@ -6,7 +6,7 @@ import AboutPage from '@/pages/about'
 import ProjectsPage from '@/pages/projects'
 import NotesPage from '@/pages/notes'
 import PhotosPage from '@/pages/photos'
-import CraftPage from '@/pages/craft'
+import ResearchPage from '@/pages/research'
 import ProjectsLayout from '@/layouts/projects-layout'
 import NotesLayout from '@/layouts/notes-layout'
 
@@ -49,7 +49,7 @@ export default function App() {
           <Route path="on-the-importance-of-sound-effects" element={<SoundEffectsPage />} />
         </Route>
         <Route path="/photos" element={<PhotosPage />} />
-        <Route path="/craft" element={<CraftPage />} />
+        <Route path="/research" element={<ResearchPage />} />
       </Routes>
     </Suspense>
   )

@@ -1,0 +1,8 @@
+node_modules
+dist
+.vite
+npm-install.log
+npm-out.txt
+npm-err.txt
+push.log
+.claude

@@ -299,7 +299,7 @@ export default function Dock() {
           {*/}
         <AppIcon
           href="/notes"
-          ariaLabel="Notes"
+          ariaLabel="Learn"
           isActive={pathname.startsWith("/notes")}
           FilledIcon={NotebookFilled}
           OutlinedIcon={NotebookOutlined}

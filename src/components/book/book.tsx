@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
+
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "../ui/hover-card";
 
 interface BookProps {
@@ -35,12 +35,11 @@ export function Book({
           className="relative [transform-style:preserve-3d] [transform:rotateY(0deg)] origin-left transition-transform duration-300 ease-out animate-[init_1s_ease_1] hover:[transform:rotateY(-20deg)_scale(1.03)_translateX(-2px)] focus:[transform:rotateY(-20deg)_scale(1.03)_translateX(-2px)]"
           style={{ width, height }}
         >
-          <Image
+          <img
             src={imageUrl}
             alt={alt}
             width={width}
             height={height}
-            priority
             className="pointer-events-none absolute inset-0 rounded-r-sm rounded-l-[3px] [transform:translateZ(22.5px)] bg-[#01060f] [box-shadow:rgba(0,0,0,0.02)_0px_1px_1px_0px,rgba(0,0,0,0.1)_0px_4px_8px_-4px,rgba(0,0,0,0.03)_0px_16px_24px_-8px] object-cover"
           />
 

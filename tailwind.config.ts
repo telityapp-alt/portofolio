@@ -1,12 +1,9 @@
 import type { Config } from "tailwindcss";
-import colors from "tailwindcss/colors";
 
 const config: Config = {
   darkMode: ["class"],
   content: [
-    "./pages/**/*.{ts,tsx,mdx}",
-    "./components/**/*.{ts,tsx,mdx}",
-    "./app/**/*.{ts,tsx,mdx}",
+    "./index.html",
     "./src/**/*.{ts,tsx,mdx}",
   ],
   prefix: "",
@@ -20,7 +17,6 @@ const config: Config = {
       xl: "1.25rem",
       "2xl": "1.5rem",
       "6xl": "4rem",
-
     },
     container: {
       center: true,
@@ -29,7 +25,6 @@ const config: Config = {
         "2xl": "1400px",
       },
     },
-
     extend: {
       backgroundImage: {
         'linear-grid-chess': 'linear-gradient(90deg,#efefef6f 1px,transparent 0),linear-gradient(180deg,#efefef6f 1px,transparent 0)',
@@ -37,13 +32,11 @@ const config: Config = {
         'linear-big-grid': 'linear-gradient(90deg, hsla(0, 0%, 100%, 0.25) 1px, transparent 0), linear-gradient(180deg, hsla(0, 0%, 83.9%, 0.25) 1px, transparent 0)',
         'diagonal-grid': 'linear-gradient(45deg, transparent 49.5%, hsla(0, 0%, 100%, 0.25) 0, hsla(0, 0%, 100%, 0.25) 50.5%,transparent 0), linear-gradient(-45deg,transparent 49.5%,hsla(0, 0%, 100%, 0.25) 0,hsla(0, 0%, 100%, 0.25) 50.5%, transparent 0)'
       },
-
       fontFamily: {
-        sans: ['var(--font-sohne)', { fontFeatureSettings: '"kern"', }],
-        serif: ['var(--font-plantijn)', { fontFeatureSettings: '"liga", "calt"', }],
+        sans: ['var(--font-sohne)', { fontFeatureSettings: '"kern"' }],
+        serif: ['var(--font-plantijn)', { fontFeatureSettings: '"liga", "calt"' }],
         handwritten: ['var(--font-handwritten)', 'Kalam', 'Caveat', 'Dancing Script', 'cursive']
       },
-
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -80,13 +73,11 @@ const config: Config = {
         },
         sidebar: "hsl(var(--sidebar))",
       },
-
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
-
       keyframes: {
         "accordion-down": {
           from: { height: "0" },

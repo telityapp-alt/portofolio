@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Image from "next/image";
+
 import { Button } from "./ui/button";
 import { SparklesTwo } from "./icons";
 import { motion, AnimatePresence } from "framer-motion";
@@ -40,7 +40,7 @@ export function LogoVariation() {
           }}
           className="w-full h-full"
         >
-          <Image
+          <img
             src={`/about-me/logo-variation/${currentImage}`}
             alt="Logo variation"
             width={1024}

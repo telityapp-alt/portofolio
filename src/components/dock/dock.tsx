@@ -28,19 +28,18 @@ import {
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { Button } from "../ui/button";
 import { Separator } from "../ui/separator";
-import { usePathname } from "next/navigation";
+import { useLocation } from "react-router-dom";
 import { useTheme } from "next-themes";
 import { useSound } from "use-sound";
 import { MotionLink } from "./customMotionComponent";
 import WebGLRaymarching from "@/components/shaders/web-gl-shader3";
 import { useAlbumContext } from "@/components/ui/album-context";
 import { X, Play, Pause, Volume2, VolumeX, Volume1 } from "lucide-react"
-import Image from "next/image"
 
 
 export default function Dock() {
   const { theme, setTheme } = useTheme();
-  const pathname = usePathname();
+  const { pathname } = useLocation();
   const [mounted, setMounted] = useState(false);
 
 
@@ -207,12 +206,10 @@ export default function Dock() {
             >
               {/* Album Cover */}
               <div className="relative w-10 h-10 rounded-lg overflow-hidden">
-                <Image
+                <img
                   src={currentTrack.albumCover}
                   alt={currentTrack.albumTitle}
-                  fill
-                  className="object-cover"
-                  sizes="md"
+                  className="object-cover w-full h-full"
                 />
                 <motion.div
                   className="absolute inset-0 bg-black/20"

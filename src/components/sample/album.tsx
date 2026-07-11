@@ -6,7 +6,6 @@ import { motion } from "framer-motion"
 import useSound from "use-sound"
 import { cn } from "@/lib/utils"
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "@/components/ui/hover-card"
-import Image from "next/image"
 import { useAlbumContext } from "@/components/ui/album-context"
 
 interface AlbumProps extends React.HTMLAttributes<HTMLDivElement> {
@@ -127,7 +126,7 @@ const Album = React.forwardRef<HTMLDivElement, AlbumProps>(
 
             {/* Center label with album cover */}
             <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 rounded-full bg-red-800 overflow-hidden border-2 border-red-900">
-              <Image
+              <img
                 src={albumCover}
                 alt={`${albumTitle} center`}
                 className="w-full h-full object-cover"
@@ -147,7 +146,7 @@ const Album = React.forwardRef<HTMLDivElement, AlbumProps>(
                 animate={{ x: isPlaying ? "45%" : 0 }}
                 transition={{ duration: 0.6, ease: "easeInOut" }}
               >
-                <Image
+                <img
                   src={albumCover}
                   alt={`${albumTitle} by ${artist}`}
                   className="w-full h-full object-cover"

@@ -100,28 +100,7 @@ export default function ImageComponent({ src, alt, className, width, height, pri
           }}
         />
       )}
-      <style jsx>{`
-        @keyframes overlayFadeIn {
-          from {
-            opacity: 0;
-            backdrop-filter: blur(0px);
-          }
-          to {
-            opacity: 1;
-            backdrop-filter: blur(8px);
-          }
-        }
-        @keyframes overlayFadeOut {
-          from {
-            opacity: 1;
-            backdrop-filter: blur(8px);
-          }
-          to {
-            opacity: 0;
-            backdrop-filter: blur(0px);
-          }
-        }
-      `}</style>
+
     <img
       ref={imageRef}
       src={src}

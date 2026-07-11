@@ -1,8 +1,7 @@
 "use client"
 
 import * as React from "react"
-import Link from "next/link"
-import { usePathname } from "next/navigation"
+import { Link, useLocation } from "react-router-dom"
 
 interface LinkItem {
     href: string;
@@ -16,7 +15,7 @@ interface ContentNavigateProps {
 const cn = (...classes: (string | undefined)[]): string => classes.filter(Boolean).join(' ');
 
 export const ContentNavigate: React.FC<ContentNavigateProps> = ({ links }) => {
-    const pathname = usePathname();
+    const { pathname } = useLocation();
 
     return (
         <aside className="fixed w-64 max-w-lg top-24 left-80">
@@ -51,15 +50,13 @@ const NavItem: React.FC<NavItemProps> = ({ href, isActive, children }) => {
                     {children}
                 </a>
             ) : (
-                <Link href={href} passHref legacyBehavior>
-                    <a
-                        className={cn(
-                            "inline-flex items-center whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:text-accent-foreground h-9 px-4 py-2 hover:bg-transparent hover:underline justify-start",
-                            isActive ? 'bg-muted hover:bg-muted' : 'hover:bg-transparent hover:underline'
-                        )}
-                    >
-                        {children}
-                    </a>
+                <Link to={href}
+                    className={cn(
+                        "inline-flex items-center whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:text-accent-foreground h-9 px-4 py-2 hover:bg-transparent hover:underline justify-start",
+                        isActive ? 'bg-muted hover:bg-muted' : 'hover:bg-transparent hover:underline'
+                    )}
+                >
+                    {children}
                 </Link>
             )}
         </React.Fragment>

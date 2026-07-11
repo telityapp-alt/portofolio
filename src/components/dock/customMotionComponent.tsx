@@ -2,11 +2,11 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 
 const Component = React.forwardRef<HTMLAnchorElement, MotionLinkProps>(
   ({ className, href, children, ...props }, ref) => (
-    <Link className={className} href={href} ref={ref} {...props}>
+    <Link className={className} to={href} ref={ref} {...(props as object)}>
       {children}
     </Link>
   )

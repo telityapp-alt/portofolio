@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+
 
 export function LogoVariation2() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
@@ -49,7 +49,7 @@ export function LogoVariation2() {
         onMouseLeave={handleMouseLeave}
       >
         {/* Main displayed image */}
-        <Image
+        <img
           src={`/about-me/logo-variation/${logoImages[currentImageIndex]}`}
           alt={`Logo variation ${currentImageIndex + 1}`}
           width={1024}
